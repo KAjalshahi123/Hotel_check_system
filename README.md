@@ -75,6 +75,13 @@ hotel-management/
 
 Live Demo: http://13.201.73.115
 
+DevOps & Cloud
+Docker
+AWS EC2
+Git
+GitHub
+Maven
+
 ### Step 1: Run Backend (Spring Boot)
 
 ```bash
