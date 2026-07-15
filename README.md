@@ -73,7 +73,7 @@ hotel-management/
 - Maven 3.6+
 - Node.js 18+
 
----
+Live Demo: http://13.201.73.115
 
 ### Step 1: Run Backend (Spring Boot)
 
